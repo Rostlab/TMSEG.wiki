@@ -1,4 +1,3 @@
-Welcome to the TMSEG wiki!
 # TMSEG2
 ======
 
@@ -38,19 +37,38 @@ As we do not use MAC, we cn not provide any information for this case.
 ## HOWTO Run, Basics
 To run the project, please use the following command:
 
-java -jar tmseg.jar -i examples/query.fasta -p examples/query.pssm -o result.out
+java -jar tmseg.jar -i examples/query.fasta -p examples/query.pssm -o query.out
 
 ### Input
-* -i
-* -p
+* -i Input FASTA file/folder
+* -p Input PSSM file/folder
 
 ### Output
-* -o
-* -r
+* -o Output file/folder (human readable)
+* -r Output file/folder (raw prediction scores)
+
+### Option
+* -m FLAG if set, do multi-job (interpret input/output paths as folders)
+* -x FLAG if set, a previous prediction is processed (must be supplied in FASTA file)
+* -t FLAG if set, only the topology prediction is performed (-x must be set)
+
 
 ### Expected Results
-For the preceeding query, you are supposed to have:
-    ...
+For the preceeding query, you are supposed to have in your query.out file:
+
+> SEGMENT	START	END
+
+> OUTSIDE	1	9
+
+> [...]
+
+>sp|Q60019|NQO8_THET8 NADH-quinone oxidoreductase subunit 8 OS=Thermus thermophilus (strain HB8 / ATCC 27634 / DSM 579) GN=nqo8 PE=1 SV=1
+
+>MTWSYPVDPYWMVALKALLVVVGLLTAFAFMTLIERRLLARFQVRMGPNRVGPFGLLQPLADAIKSIFKEDIVVAQADRFLFVLAPLISVVFALLAFGLIPFGPPGSFFGYQPWVINLDLGILYLFAVSELAVYGIFLSGWASGSKYSLLGSLRSSASLISYELGLGLALLAPVLLVGSLNLNDIVNWQKEHGWLFLYAFPAFLVYLIASMAEAARTPFDLPEAEQELVGGYHTEYSSIKWALFQMAEYIHFITASALIPTLFLGGWTMPVLEVPYLWMFLKIAFFLFFFIWIRATWFRLRYDQLLRFGWGFLFPLALLWFLVTALVVALDLPRTYLLYLSALSFLVLLGAVLYTPKPARKGGGA
+
+>222222222HHHHHHHHHHHHHHHHHHHHHHHHH111111111111111111111111111111111111111111111HHHHHHHHHHHHHHHHHHHHHHH2222222222222222222HHHHHHHHHHHHHHHHHHHHH111111111111HHHHHHHHHHHHHHHHHHHHHHH222222222222222HHHHHHHHHHHHHHHHHHHHHH1111111111111111111111111111HHHHHHHHHHHHHHHHHHHH22222222HHHHHHHHHHHHHHHHHHHHHHH1111111111111111HHHHHHHHHHHHHHHHHHHHHH2HHHHHHHHHHHHHHHHHHHHHH11111111111
+
+The first part tells you how is he protein segmented, the second gives you the name of the protein.
 
 ## Method Description
 ### Authors
