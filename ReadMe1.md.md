@@ -72,6 +72,8 @@ The first part tells you how is he protein segmented, the second gives you the n
 
 ## Method Description
 ### Authors
+TMSEG was written by Michael Bernhofer <michael.bernhofer@mytum.de>.
+
 ### Publications
 ### Description (ML ? )
 ### Training / Test Data
