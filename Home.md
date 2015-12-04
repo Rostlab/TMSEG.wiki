@@ -5,6 +5,7 @@ Stable version: `2.1.0`
 
 TMSEG (TransMembrane SEGmentation) is a tool which segment the protein into differents parts: membrane, ... It uses a model to predict the segmentation.
 
+Compatible with Java 8 (current release) and Java 7.
 
 ## HOWTO Install
 ### On all platforms:
@@ -17,8 +18,8 @@ TMSEG (TransMembrane SEGmentation) is a tool which segment the protein into diff
 _Git-lfs installation_
 * Navigate to git-lfs.github.com and click Download.
 * On your computer, locate the downloaded file.
-* Unzip the zip file and double click on the file called install.bat.
-* Open Git Bash.
+* Unzip the zip file and double click on the file called install.bat (windows) or install.sh (Linux).
+* Open Git Bash (windows). / Open the command line (Linux)
 * Verify that the installation was successful:
 
 > $ git lfs init
