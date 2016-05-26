@@ -1,9 +1,9 @@
-# TMSEG2
+# TMSEG
 ======
 
-Stable version: `2.1.0`
+Stable version: `2.2.1`
 
-TMSEG (TransMembrane SEGmentation) is a tool which segment the protein into differents parts: membrane, ... It uses a model to predict the segmentation.
+TMSEG is a tool which predicts transmembrane proteins, and their transmembrane helices and topology.
 
 Compatible with Java 8 (current release) and Java 7.
 
@@ -48,13 +48,23 @@ java -jar tmseg.jar -i examples/query.fasta -p examples/query.pssm -o query.out
 ### Expected Results
 For the preceeding query, you are supposed to have in your query.out file:
 
-> SEGMENT	START	END
+>\# SEGMENT     START   END     RI
 
-> OUTSIDE	1	9
+>\##
+
+>\# OUTSIDE     1       9
+
+>\# TRANSMEM    10      34      8
+
+>\# INSIDE      35      79
+
+>\# TRANSMEM    80      102     8
+
+>\# OUTSIDE     103     121
 
 > [...]
 
->sp|Q60019|NQO8_THET8 NADH-quinone oxidoreductase subunit 8 OS=Thermus thermophilus (strain HB8 / ATCC 27634 / DSM 579) GN=nqo8 PE=1 SV=1
+>\>sp|Q60019|NQO8_THET8 NADH-quinone oxidoreductase subunit 8 OS=Thermus thermophilus (strain HB8 / ATCC 27634 / DSM 579) GN=nqo8 PE=1 SV=1
 
 >MTWSYPVDPYWMVALKALLVVVGLLTAFAFMTLIERRLLARFQVRMGPNRVGPFGLLQPLADAIKSIFKEDIVVAQADRFLFVLAPLISVVFALLAFGLIPFGPPGSFFGYQPWVINLDLGILYLFAVSELAVYGIFLSGWASGSKYSLLGSLRSSASLISYELGLGLALLAPVLLVGSLNLNDIVNWQKEHGWLFLYAFPAFLVYLIASMAEAARTPFDLPEAEQELVGGYHTEYSSIKWALFQMAEYIHFITASALIPTLFLGGWTMPVLEVPYLWMFLKIAFFLFFFIWIRATWFRLRYDQLLRFGWGFLFPLALLWFLVTALVVALDLPRTYLLYLSALSFLVLLGAVLYTPKPARKGGGA
 
@@ -62,21 +72,6 @@ For the preceeding query, you are supposed to have in your query.out file:
 
 The first part tells you how is he protein segmented, the second gives you the name of the protein.
 
-## Method Description
-### Authors
-TMSEG was written by Michael Bernhofer <michael.bernhofer@mytum.de>.
-
-### Publications
-### Description (ML ? )
-### Training / Test Data
-    ...
-
-## Evaluation
-
-## Perhaps:
-### Performance measures used (F1 ?, Accuracy ?, ROC Curve ?, ...)
-### Comparison with other tools
-    ...
 
 ## Application flow
 
