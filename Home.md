@@ -70,7 +70,15 @@ For the preceeding query, you are supposed to have in your query.out file:
 
 >222222222HHHHHHHHHHHHHHHHHHHHHHHHH111111111111111111111111111111111111111111111HHHHHHHHHHHHHHHHHHHHHHH2222222222222222222HHHHHHHHHHHHHHHHHHHHH111111111111HHHHHHHHHHHHHHHHHHHHHHH222222222222222HHHHHHHHHHHHHHHHHHHHHH1111111111111111111111111111HHHHHHHHHHHHHHHHHHHH22222222HHHHHHHHHHHHHHHHHHHHHHH1111111111111111HHHHHHHHHHHHHHHHHHHHHH2HHHHHHHHHHHHHHHHHHHHHH11111111111
 
-The first part tells you how is he protein segmented, the second gives you the name of the protein.
+The first part tells you how is the protein segmented, the second gives you the name of the protein.
+
+**Residue Annotations in TMSEG output**
+
+* N : not a membrane protein
+* S : signal peptide
+* 1 : intracellular
+* H : transmembrane helix
+* 2 : extracellular
 
 
 ## Application flow
