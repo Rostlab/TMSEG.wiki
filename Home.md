@@ -27,6 +27,10 @@ _Git-lfs installation_
 > git lfs initialized
 
 ## HOWTO Run, Basics
+The TMSEG input requires evolutionary data in the form of a PSSM, typically generated via PSI-BLAST.
+
+Detailed instructions for PSSM generation are currently available on the [RostLab TMSEG Wiki](https://rostlab.org/owiki/index.php/Tmseg).
+
 To run the project, please use the following command:
 
 java -jar tmseg.jar -i examples/query.fasta -p examples/query.pssm -o query.out
