@@ -8,23 +8,16 @@ TMSEG is a tool which predicts transmembrane proteins, and their transmembrane h
 Compatible with Java 8 (current release) and Java 7.
 
 ## HOWTO Install
-### On all platforms:
-* Make sure git-lfs is installed ($ git lfs init)
-* If not (the preceding command tool does not gives you "git lfs initialized"), please download it
+### Install git large-file-storage (git-lfs)
+* Download and install [git lfs](https://git-lfs.github.com/)
+  * Linux : Unzip, double click install.sh.
+  * Windows : Install from .exe
+  * See [git lfs wiki](https://github.com/git-lfs/git-lfs/wiki/Installation) for help during installation
+* Complete installation
+  * Linux: $ git lfs init --> should return "git lfs initialized"
+  * Windows:>git lfs install --> should return "git lfs initialized", >git-lfs --help --> should return the help documents
 * Clone the repository
 * Installation is ended!
-
-
-_Git-lfs installation_
-* Navigate to git-lfs.github.com and click Download.
-* On your computer, locate the downloaded file.
-* Unzip the zip file and double click on the file called install.bat (windows) or install.sh (Linux).
-* Open Git Bash (windows). / Open the command line (Linux)
-* Verify that the installation was successful:
-
-> $ git lfs init
-
-> git lfs initialized
 
 ## HOWTO Run, Basics
 The TMSEG input requires evolutionary data in the form of a PSSM, typically generated via PSI-BLAST.
